@@ -66,6 +66,7 @@ class LocationAdmin(admin.ModelAdmin):
     list_filter = ('created_at', )
     empty_value_display = '-пусто-'
 
+
 @admin.register(Comment)
 class CommentAdmin(admin.ModelAdmin):
     list_display = ('text', 'post', 'author', 'created_at')
